@@ -27,7 +27,6 @@ I am currently supported by a Barr Fellowship at Caltech. Prior to this, I compl
 yinuo [at] caltech.edu
 
 **Address**\
-Planetary Sciences, GPS\
-California Institute of Technology\
+GPS, California Institute of Technology\
 1200 E. California Blvd\
 Pasadena, CA 91125, USA
